@@ -1,68 +1,14 @@
-# Resep Nusantara
+# Resep Nusantara: Module 4
 
-Aplikasi web modern untuk menemukan resep masakan dan minuman khas Indonesia. Dibangun sebagai Progressive Web App (PWA), aplikasi ini dapat diinstal di perangkat Anda dan berfungsi penuh bahkan saat offline.
+A React coursework project for browsing Indonesian food and drink recipes. The catalog supports search and category filters. Each recipe has a detail page, and recipes can be added to a favorites list for the current session.
 
-## Memulai Proyek
+Recipes are bundled in `src/data/`, so the app does not need a backend. Vite builds the app and generates its web app manifest and service worker.
 
-Pastikan Anda sudah menginstal Node.js di sistem Anda (disarankan v18+).
+## Run locally
 
-### Buat Proyek React dengan Vite
-Buka terminal di lokasi folder yang Anda inginkan, lalu jalankan perintah ini untuk membuat proyek baru.
-
-```bash
-npm create vite@latest resep-nusantara -- --template react
-```
-lalu masuk ke direktory proyek
-
-```bash
-cd resep-nusantara
-```
-### Instalasi Semua Dependensi
-
-```bash
-npm install lucide-react
-
-npm install -D vite-plugin-pwa
-
-npm install tailwindcss @tailwindcss/vite
-```
-### Mulai Koding
-
-Setup awal selesai! Sekarang Anda bisa mulai membuat struktur folder (src/components, src/pages, src/data) dan mengisi file-file kode seperti HomePage.jsx, makanan.js, dan lainnya.
-
-### Mode Pengembangan
-
-```bash
+```sh
+npm ci
 npm run dev
 ```
 
-### Mode Produksi
-
-```bash
-npm run build
-```
-
-### Pengujian PWA di Mobile
-
-#### Bangun aplikasi dengan perintah npm run build
-
-#### install serve untuk menjalankan folder dist hasil build
-
-```bash
-npm install -g serve
-```
-
-#### jalankan server produksi
-
-```bash
-serve -s dist
-```
-Perhatikan alamat Network yang muncul di terminal (misal: http://192.168.1.10:3000).
-
-Akses dari HP Anda:
-
-Pastikan laptop dan HP Anda terhubung ke jaringan Wi-Fi yang sama.
-
-Buka browser Chrome di HP Anda dan ketikkan alamat Network tadi.
-
-Aplikasi akan terbuka, dan Anda akan melihat opsi untuk menginstalnya
+Use `npm run lint` to check the code, or run `npm run build` followed by `npm run preview` to try the production build.
